@@ -1,0 +1,7 @@
+streamlit
+pytesseract
+pdf2image
+PyPDF2
+pillow
+google-generativeai
+reportlab
